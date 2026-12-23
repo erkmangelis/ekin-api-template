@@ -23,7 +23,7 @@ RUN RID="linux-$([ "$TARGETARCH" = "amd64" ] && echo x64 || echo "$TARGETARCH")"
     && dotnet ef migrations bundle --project src/MyService.Api --configuration Release --context AppDbContext \
        --target-runtime "$RID" --self-contained --output /app/efbundle
 
-FROM mcr.microsoft.com/dotnet/runtime-deps:10.0 AS migrator
+FROM mcr.microsoft.com/dotnet/runtime-deps:11.0 AS migrator
 COPY --from=bundle /app/efbundle /app/efbundle
 USER $APP_UID
 ENTRYPOINT ["/app/efbundle"]
