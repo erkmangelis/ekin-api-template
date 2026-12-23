@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MyService.Analyzers/MyService.Analyzers.csproj" />
+    <Project Path="src/MyService.Analyzers.CodeFixes/MyService.Analyzers.CodeFixes.csproj" />
+    <Project Path="src/MyService.Api/MyService.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MyService.Analyzers.Tests/MyService.Analyzers.Tests.csproj" />
+    <Project Path="tests/MyService.Api.IntegrationTests/MyService.Api.IntegrationTests.csproj" />
+    <Project Path="tests/MyService.Api.UnitTests/MyService.Api.UnitTests.csproj" />
+  </Folder>
+</Solution>
