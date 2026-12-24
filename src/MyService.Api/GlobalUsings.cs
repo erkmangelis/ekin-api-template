@@ -7,6 +7,7 @@ global using MyService.Api.Features.Auth;
 global using MyService.Api.Features.Notes;
 global using MyService.Api.Features.Profiles;
 global using MyService.Api.Infrastructure;
+global using MyService.Api.Infrastructure.Http;
 global using MyService.Api.Infrastructure.Idempotency;
 global using MyService.Api.Infrastructure.Jobs;
 global using MyService.Api.Resources;
