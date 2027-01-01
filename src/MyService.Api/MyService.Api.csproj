@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <RootNamespace>MyService.Api</RootNamespace>
-    <UserSecretsId>MyService-effca998-42de-4d68-be52-d44b822b91d5</UserSecretsId>
+    <UserSecretsId>MyService-38700b6a-28b5-44ef-a65b-b922dc8b1b80</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
